@@ -62,6 +62,8 @@ public class MoveEntity {
         this.game = game;
     }
 
+    public MoveEntity() {}
+
     /** Zwraca informację, czy ruch był poddaniem partii. */
     public boolean isResign() { return isResign; }
 
